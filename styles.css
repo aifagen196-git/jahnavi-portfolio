@@ -267,3 +267,9 @@
   .nav-overlay.show{opacity:1;visibility:visible;}
   @media (min-width:681px){.nav-overlay{display:none;}}
   .menu-btn{z-index:100;position:relative;}
+
+  /* fix: scrolled nav's backdrop-filter was clipping the mobile menu panel */
+  .nav.menu-open{background:#fff !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;box-shadow:0 1px 0 var(--line) !important;}
+  @media (max-width:680px){
+    .nav-links{background:#fff !important;min-height:100vh;}
+  }

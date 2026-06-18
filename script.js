@@ -17,6 +17,7 @@ document.getElementById('yr').textContent = new Date().getFullYear();
     navLinks.classList.toggle('open', open);
     menuBtn.classList.toggle('open', open);
     navOverlay.classList.toggle('show', open);
+    nav.classList.toggle('menu-open', open);
     document.body.style.overflow = open ? 'hidden' : '';
   }
   menuBtn.addEventListener('click', ()=> setMenu(!navLinks.classList.contains('open')) );
